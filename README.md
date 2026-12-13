@@ -27,6 +27,7 @@ Open `.env` and paste your key after `AI_KEY=`. Never share this file or push it
 | Give the bot the shop's facts | `shop.js`, `04-with-facts.js` | `npm run facts` |
 | Rules that keep it honest | `bot.js` | `npm run bot -- "Do you deliver?"` |
 | Test it with 10 tricky questions | `06-test.js` | `npm test` |
+| A real conversation with memory | `07-chat.js` | `npm run chat` |
 
 ## The whole idea in one line
 The model does the talking. Your data gives the facts.

@@ -1,4 +1,4 @@
-// Lesson 4: give the bot the shop's facts
+// Lesson 3: give the bot the shop's facts
 import { ask } from "./ai.js";
 import { shop } from "./shop.js";
 

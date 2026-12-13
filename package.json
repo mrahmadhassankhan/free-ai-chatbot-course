@@ -7,6 +7,7 @@
     "first": "node --env-file=.env 03-first-message.js",
     "facts": "node --env-file=.env 04-with-facts.js",
     "bot": "node --env-file=.env bot.js",
-    "test": "node --env-file=.env 06-test.js"
+    "test": "node --env-file=.env 06-test.js",
+    "chat": "node --env-file=.env 07-chat.js"
   }
 }

@@ -1,4 +1,4 @@
-// Lesson 5: rules that keep the bot honest
+// Lesson 4: rules that keep the bot honest
 import { ask } from "./ai.js";
 import { shop } from "./shop.js";
 

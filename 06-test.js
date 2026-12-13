@@ -1,4 +1,4 @@
-// Lesson 6: test the bot with 10 tricky questions
+// Lesson 5: test the bot with 10 tricky questions
 import { reply } from "./bot.js";
 
 const NO = "I don't have that information";
