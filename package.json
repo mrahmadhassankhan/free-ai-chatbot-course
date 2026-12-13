@@ -1,0 +1,12 @@
+{
+  "name": "kafe22-chatbot",
+  "private": true,
+  "type": "module",
+  "description": "Your First AI Chatbot in 60 Minutes, a free course by Hassan AI Labs",
+  "scripts": {
+    "first": "node --env-file=.env 03-first-message.js",
+    "facts": "node --env-file=.env 04-with-facts.js",
+    "bot": "node --env-file=.env bot.js",
+    "test": "node --env-file=.env 06-test.js"
+  }
+}
