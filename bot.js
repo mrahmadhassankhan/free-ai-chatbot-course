@@ -22,6 +22,6 @@ export function reply(question) {
 }
 
 // Run it directly: node --env-file=.env bot.js "Do you deliver?"
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1]?.endsWith("bot.js")) {
   console.log(await reply(process.argv.slice(2).join(" ") || "Do you deliver?"));
 }
